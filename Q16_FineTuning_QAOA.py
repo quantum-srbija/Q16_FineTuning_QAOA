@@ -68,7 +68,7 @@ except ImportError:
 # =========================
 # Konfiguracija
 # =========================
-CSV_PATH = Path("/Users/4c/Desktop/GHQ/data/loto7hh_4600_k31.csv")
+CSV_PATH = Path("/data/loto7hh_4600_k31.csv")
 N_NUMBERS = 7
 N_MAX = 39
 EPS_COST = 1e-6
@@ -257,7 +257,7 @@ if __name__ == "__main__":
 Q16 Fine-Tuning (QAOA — linear-ramp, bez klas. optimizera): CSV: /data/loto7hh_4600_k31.csv
 redova: 4600 | seed: 39
 BEST hparam: nq= 6 | p (slojeva): 1 | γ_scale: 0.5 | β_scale: 2.0 | cos(bias, freq_csv): 0.957789
-predikcija NEXT: (4, 6, 12, 15, 17, 19, 22)
+predikcija NEXT: (4, 6, x, y, z, 19, 22)
 """
 
 
